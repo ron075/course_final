@@ -47,8 +47,7 @@ only be used on localhost.
   and the preserved offline workspace database.
 - `demo_server/` contains the reproducible online demo, a loadable offline
   sample database, config, and seeder.
-- `project_files/` contains the test suite, manual test plan, and a preserved
-  copy of the previous demo server.
+- `project_files/` contains the test suite and a manual test plan
 
 The single `application/requirements.txt` contains desktop and server
 dependencies. Automatic startup setup uses it together with
