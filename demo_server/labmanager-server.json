@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "folder": ".",
+  "bind_host": "127.0.0.1",
+  "port": 8765,
+  "address": "http://127.0.0.1:8765",
+  "ssl_certfile": null,
+  "ssl_keyfile": null,
+  "smtp_host": "",
+  "smtp_port": 587,
+  "smtp_username": "",
+  "smtp_sender": "",
+  "smtp_starttls": true,
+  "smtp_password_environment": "LABMANAGER_SMTP_PASSWORD"
+}

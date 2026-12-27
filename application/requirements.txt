@@ -1,0 +1,7 @@
+PySide6==6.12.0
+PySide6-WebEngine==6.12.0.140
+argon2-cffi>=23.1
+fastapi>=0.110
+httpx2
+uvicorn[standard]>=0.27
+keyring>=25

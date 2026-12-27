@@ -1,0 +1,4 @@
+OpenMoji emoji icons (assets/emoji/*.svg)
+Copyright (c) Contributors to the OpenMoji project.
+Licensed under the CC-BY-SA 4.0 license.
+Source: https://openmoji.org  /  https://github.com/hannabu/OpenMoji

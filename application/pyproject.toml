@@ -1,0 +1,25 @@
+[project]
+name = "lab-manager"
+version = "0.1.0"
+description = "Laboratory protocol, reagent, and inventory management"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6==6.12.0",
+    "PySide6-WebEngine==6.12.0.140",
+    "argon2-cffi>=23.1",
+    "fastapi>=0.110",
+    "httpx2",
+    "uvicorn[standard]>=0.27",
+    "keyring>=25",
+]
+
+[project.scripts]
+lab-manager = "lab_manager.app:main"
+lab-manager-server = "lab_manager.server:main"
+
+[tool.setuptools.package-data]
+lab_manager = ["assets/*.svg", "assets/sounds/*.ogg", "assets/sounds/LICENSE.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["../project_files/tests"]
+
